@@ -1,0 +1,1 @@
+Completed User Story 1 -(3 points): User registration and login (General as well as specific user).
