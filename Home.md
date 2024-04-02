@@ -6,7 +6,7 @@ Welcome to the NMSU Apartment Finder project wiki! This page serves as a central
 
 The NMSU Apartment Finder is designed to simplify the process of finding apartments for NMSU students. It provides users with the ability to search for apartments based on various criteria, view detailed information about each listing, and contact property managers directly.
 
-********#Features********
+# ********Features********
 
 Search functionality based on location, price range, number of bedrooms, and amenities.
 Interactive map displaying available apartments.
