@@ -11,8 +11,11 @@ The NMSU Apartment Finder is designed to simplify the process of finding apartme
 Search functionality based on location, price range, number of bedrooms, and amenities.
 Interactive map displaying available apartments.
 Detailed view of apartment listings including photos, price, amenities, and contact information.
-User account creation for saving favorite apartments and managing listings (for property owners).
-Getting Started
-This section should provide instructions on how to set up the project locally. Include steps to clone the repository, install dependencies, and run the project.
+
+Sprint 1: 
+
+In the current Sprint, User account creation and login system has been implemented(for property owners and tenants).
+
+Sprint2:
 
 
