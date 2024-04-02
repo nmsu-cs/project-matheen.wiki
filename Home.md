@@ -23,6 +23,11 @@ Database: MySQL, managed through phpMyAdmin, serves as the database management s
 Development Environment: Visual Studio Code (VSCode) is used as the integrated development environment (IDE) for writing PHP, JavaScript, HTML, and CSS code. Its extensive library of extensions and support for PHP and web development workflows enhance productivity and collaboration.
 
 
+# **Third-Party Services:**
+No specific third-party services are being utilized, but can integrate services for email notifications or payment processing.
+
+# ****Sprint Planning:****
+
 **Sprint 1:**
 
 In the current Sprint, User account creation and login system has been implemented(for property owners and tenants).
