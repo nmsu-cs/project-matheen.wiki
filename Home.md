@@ -58,3 +58,6 @@ sending the message and receiving confirmation(2 points), the interface for owne
 Finalize UI/UX improvements, conduct user testing, and prepare for deployment
 
 
+
+## **Troubleshooting:**
+Should you have any issues as an user feel free to reach out to me. 
