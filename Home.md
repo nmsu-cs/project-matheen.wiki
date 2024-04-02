@@ -18,4 +18,27 @@ In the current Sprint, User account creation and login system has been implement
 
 **Sprint 2:**
 
+Add apartment listing(2-points) and delete listing feature 
+(2 points). Implement search functionality with filters: only price (3 points). 
+
+**Sprint 3:**
+
+Implement search functionality with filters: location(3 
+points), amenities(3 points) and bedrooms with pet friendly(3 points). 
+
+**Sprint 4:**
+
+Implement search functionality with filters: bedrooms 
+without pet friendly(3 points), saving the preferences (3 points), compare and matching the 
+preference from listing(3 points). 
+
+**Sprint 5:** 
+
+Creating a contact button/option(2 points), 
+sending the message and receiving confirmation(2 points), the interface for owner to respond.
+
+**Sprint 6:** 
+
+Finalize UI/UX improvements, conduct user testing, and prepare for deployment
+
 
