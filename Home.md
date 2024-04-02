@@ -31,7 +31,7 @@ No specific third-party services are being utilized, but can integrate services 
 
 **Sprint 1:**
 
-In the current Sprint, User account creation and login system has been implemented(for property owners and tenants).
+User account creation and login system has been implemented(for property owners and tenants).
 
 **Sprint 2:**
 
