@@ -12,10 +12,10 @@ Search functionality based on location, price range, number of bedrooms, and ame
 Interactive map displaying available apartments.
 Detailed view of apartment listings including photos, price, amenities, and contact information.
 
-**Sprint 1: **
+**Sprint 1:**
 
 In the current Sprint, User account creation and login system has been implemented(for property owners and tenants).
 
-**Sprint2:**
+**Sprint 2:**
 
 
