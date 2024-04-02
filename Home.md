@@ -12,6 +12,17 @@ Search functionality based on location, price range, number of bedrooms, and ame
 Interactive map displaying available apartments.
 Detailed view of apartment listings including photos, price, amenities, and contact information.
 
+# ******Architecture Overview******
+
+## **Technologies Used:**
+
+
+Frontend: The user interface is developed with HTML, CSS, and JavaScript, providing a responsive and intuitive experience across various devices and screen sizes.
+Backend: PHP is used for server-side logic, handling requests, and interacting with the database. PHP's integration with web servers and databases makes it a suitable choice for dynamic content generation based on user interactions.
+Database: MySQL, managed through phpMyAdmin, serves as the database management system. It stores and organizes user data, apartment listings, and interactions within the application.
+Development Environment: Visual Studio Code (VSCode) is used as the integrated development environment (IDE) for writing PHP, JavaScript, HTML, and CSS code. Its extensive library of extensions and support for PHP and web development workflows enhance productivity and collaboration.
+
+
 **Sprint 1:**
 
 In the current Sprint, User account creation and login system has been implemented(for property owners and tenants).
