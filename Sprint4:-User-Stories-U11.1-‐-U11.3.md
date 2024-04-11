@@ -1,1 +1,1 @@
-Sprint 4: 
+Sprint 4: Creating a messaging system. A contact/send message button creating with responding or receiving a message capability.
