@@ -58,7 +58,8 @@ sending the message and receiving confirmation(2 points), the interface for owne
 
 Finalize UI/UX improvements, conduct user testing, and prepare for deployment
 
-
-
+## **How to Install and Run the Project:**
+All have all the files provided here in one folder. You need to have a database root directory where you create/have different tables to store information related to user and property.
+ 
 ## **Troubleshooting:**
 Should you have any issues as an user feel free to reach out to me. 
