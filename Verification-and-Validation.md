@@ -16,3 +16,5 @@ I performed integration tests to verify proper interactions between system compo
 Functional Testing:
 
 I undertook system-wide functional testing to evaluate the performance of each feature, from initiating an apartment search to comparing different listings, ensuring the system was intuitive and aligned with expected user behaviors.
+
+I utilized the insights from each testing phase, modified and enhanced the application. This iterative approach allowed for easy resolution of issues, ensuring the final product was good and user-friendly.
